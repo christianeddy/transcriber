@@ -1,0 +1,32 @@
+
+# Modelos pesados (2.5GB)
+
+venv/
+
+
+
+# Token de HuggingFace
+
+.hf_token
+
+
+
+# Audios del cliente (privados)
+
+audios/
+
+
+
+# Cache de modelos
+
+__pycache__/
+
+*.pyc
+
+
+
+# Outputs de transcripción
+
+output/
+
+test_audio.*
