@@ -29,4 +29,10 @@ __pycache__/
 
 output/
 
+# Documentación y tests
+docs/
+tests/
+
 test_audio.*
+.env
+.env.*
